@@ -1,0 +1,316 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B1102030405060708090A0B0C01 /* ClipboardManagerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1102030405060708090A0B0CF1App; };
+		B1102030405060708090A0B0C02 /* ClipboardItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1102030405060708090A0B0CF2Item; };
+		B1102030405060708090A0B0C03 /* ClipboardMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1102030405060708090A0B0CF3Mon; };
+		B1102030405060708090A0B0C04 /* ContentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1102030405060708090A0B0CF4VM; };
+		B1102030405060708090A0B0C05 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1102030405060708090A0B0CF5View; };
+		B1102030405060708090A0B0C06 /* ClipboardCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1102030405060708090A0B0CF6Card; };
+		B1102030405060708090A0B0C07 /* SettingsRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1102030405060708090A0B0CF7Sett; };
+		B1102030405060708090A0B0C08 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F1102030405060708090A0B0CF8Asst; };
+		B1102030405060708090A0B0C09 /* AppStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1102030405060708090A0B0CF9Str; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F1102030405060708090A0B0CF1App /* ClipboardManagerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardManagerApp.swift; sourceTree = "<group>"; };
+		F1102030405060708090A0B0CF2Item /* ClipboardItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardItem.swift; sourceTree = "<group>"; };
+		F1102030405060708090A0B0CF3Mon /* ClipboardMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardMonitor.swift; sourceTree = "<group>"; };
+		F1102030405060708090A0B0CF4VM /* ContentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentViewModel.swift; sourceTree = "<group>"; };
+		F1102030405060708090A0B0CF5View /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F1102030405060708090A0B0CF6Card /* ClipboardCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardCardView.swift; sourceTree = "<group>"; };
+		F1102030405060708090A0B0CF7Sett /* SettingsRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsRow.swift; sourceTree = "<group>"; };
+		F1102030405060708090A0B0CF8Asst /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F1102030405060708090A0B0CF9Str /* AppStrings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStrings.swift; sourceTree = "<group>"; };
+		P1102030405060708090A0B0CAP /* ClipboardManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClipboardManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FB102030405060708090A0B0C01 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0102030405060708090A0B0C02 /* = Project root */ = {
+			isa = PBXGroup;
+			children = (
+				G1102030405060708090A0B0CSRC /* Sources */,
+				0102030405060708090A0B0C04 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G1102030405060708090A0B0CSRC /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				F1102030405060708090A0B0CF1App /* ClipboardManagerApp.swift */,
+					F1102030405060708090A0B0CF9Str /* AppStrings.swift */,
+				G1102030405060708090A0B0CMOD /* Models */,
+				G1102030405060708090A0B0CSRV /* Services */,
+				G1102030405060708090A0B0CVM /* ViewModels */,
+				G1102030405060708090A0B0CVW /* Views */,
+				F1102030405060708090A0B0CF8Asst /* Assets.xcassets */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		G1102030405060708090A0B0CMOD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F1102030405060708090A0B0CF2Item /* ClipboardItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G1102030405060708090A0B0CSRV /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F1102030405060708090A0B0CF3Mon /* ClipboardMonitor.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G1102030405060708090A0B0CVM /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				F1102030405060708090A0B0CF4VM /* ContentViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		G1102030405060708090A0B0CVW /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F1102030405060708090A0B0CF5View /* ContentView.swift */,
+				F1102030405060708090A0B0CF6Card /* ClipboardCardView.swift */,
+				F1102030405060708090A0B0CF7Sett /* SettingsRow.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		0102030405060708090A0B0C04 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				P1102030405060708090A0B0CAP /* ClipboardManager.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0102030405060708090A0B0C05 /* ClipboardManager */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0102030405060708090A0B0C09 /* Build configuration list for PBXNativeTarget "ClipboardManager" */;
+			buildPhases = (
+				0102030405060708090A0B0C06 /* Sources */,
+				FB102030405060708090A0B0C01 /* Frameworks */,
+				0102030405060708090A0B0C07 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClipboardManager;
+			productName = ClipboardManager;
+			productReference = P1102030405060708090A0B0CAP /* ClipboardManager.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0102030405060708090A0B0C01 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					0102030405060708090A0B0C05 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = 0102030405060708090A0B0C08 /* Build configuration list for PBXProject "ClipboardManager" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 0102030405060708090A0B0C02;
+			productRefGroup = 0102030405060708090A0B0C04 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0102030405060708090A0B0C05 /* ClipboardManager */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0102030405060708090A0B0C07 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1102030405060708090A0B0C08 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0102030405060708090A0B0C06 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1102030405060708090A0B0C01 /* ClipboardManagerApp.swift in Sources */,
+				B1102030405060708090A0B0C02 /* ClipboardItem.swift in Sources */,
+				B1102030405060708090A0B0C03 /* ClipboardMonitor.swift in Sources */,
+				B1102030405060708090A0B0C04 /* ContentViewModel.swift in Sources */,
+				B1102030405060708090A0B0C05 /* ContentView.swift in Sources */,
+				B1102030405060708090A0B0C06 /* ClipboardCardView.swift in Sources */,
+				B1102030405060708090A0B0C07 /* SettingsRow.swift in Sources */,
+				B1102030405060708090A0B0C09 /* AppStrings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0102030405060708090A0B0C0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0102030405060708090A0B0C0B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		0102030405060708090A0B0C0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.clipboardmanager.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		0102030405060708090A0B0C0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.clipboardmanager.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0102030405060708090A0B0C08 /* Build configuration list for PBXProject "ClipboardManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0102030405060708090A0B0C0A /* Debug */,
+				0102030405060708090A0B0C0B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0102030405060708090A0B0C09 /* Build configuration list for PBXNativeTarget "ClipboardManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0102030405060708090A0B0C0C /* Debug */,
+				0102030405060708090A0B0C0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0102030405060708090A0B0C01 /* Project object */;
+}
