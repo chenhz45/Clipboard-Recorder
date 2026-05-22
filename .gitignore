@@ -27,6 +27,8 @@ build/
 *.app
 *.dmg
 *.ipa
+
+# Release artifacts (keep out of repo, upload to GitHub Releases)
 *.zip
 
 # IDE
