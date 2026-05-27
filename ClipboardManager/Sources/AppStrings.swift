@@ -32,6 +32,11 @@ enum AppStrings {
     static var yesterday: String { isChinese ? "昨天" : "Yesterday" }
     static func daysAgo(_ n: Int) -> String { isChinese ? "\(n) 天前" : "\(n) days ago" }
 
+    // MARK: - Welcome
+
+    static var welcomeTitle: String { isChinese ? "运行成功" : "App is running" }
+    static var welcomeMessage: String { isChinese ? "请在状态栏找寻图标" : "Look for the icon in the status bar" }
+
     // MARK: - Clipboard Monitor
 
     static func imageName(_ time: String) -> String {
